@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flux Media — Selected Work</title>
+<meta name="description" content="A curated showcase of websites and digital experiences designed by Flux Media.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#" class="logo">Flux Media</a>
+
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn-start">Start a Project</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">&times;</button>
+  <nav aria-label="Mobile Primary">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn-start">Start a Project</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <section class="hero">
+    <p class="eyebrow reveal">Selected Work</p>
+    <h1 class="reveal">Digital experiences designed to make businesses stand out.</h1>
+    <p class="hero-sub reveal">Six live websites designed and built by Flux Media — every card opens the real project.</p>
+  </section>
+
+  <section class="work" id="work">
+
+    <a class="featured-project reveal" id="featuredProject" href="#" target="_blank" rel="noopener noreferrer">
+      <!-- populated by script.js from projects.js data -->
+    </a>
+
+    <div class="filter-bar">
+      <div class="filter-scroll" id="filterBar" role="tablist" aria-label="Filter projects by category">
+        <!-- buttons injected by script.js -->
+      </div>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+      <!-- project cards injected by script.js -->
+    </div>
+
+    <p class="empty-state" id="emptyState" hidden>No projects in this category yet.</p>
+
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="reveal">We design websites that help businesses look as good online as they are offline.</h2>
+    <p class="reveal">Flux Media creates modern, mobile-friendly websites and digital experiences for hotels, restaurants and small businesses across Sri Lanka — built to earn trust and turn visitors into enquiries.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="eyebrow reveal">Have a project in mind?</p>
+    <h2 class="reveal">Let's create something worth remembering.</h2>
+    <div class="contact-actions reveal">
+      <a href="https://wa.me/94772131929" class="btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/fluxmedia.lk" class="btn-outline" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@fluxmedia.lk" class="btn-outline" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://wa.me/94772131929" class="btn-start">Start a Project</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-logo">Flux Media</p>
+      <p class="footer-tag">Digital Marketing • Web Design • Development</p>
+    </div>
+    <div class="footer-social" aria-label="Social links">
+      <a href="https://www.instagram.com/fluxmedia.lk" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a href="https://www.tiktok.com/@fluxmedia.lk" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+      <a href="https://wa.me/94772131929" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; 2026 Flux Media. All rights reserved.</p>
+</footer>
+
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
